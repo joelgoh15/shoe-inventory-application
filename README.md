@@ -9,11 +9,12 @@
     <li>HTML5</li>
     <li>CSS3</li>
     <li>JavaScript</li>
-    <li>ASP.Net</li>
+    <li>ASP.NET</li>
     <li>Synchronous Web-API(RESTful)</li>
     <li>C#</li>
     <li>LINQ</li>
     <li>MSSQL Database</li>
+    <li>.NET Frameworok 4.8</li>
   </ul>
 </p>
 

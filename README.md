@@ -1,11 +1,10 @@
-## Introduction
-A shoe inventory application.
+## About
+<p>A shoe inventory application.</p>
 
-## Technical Details
-A project with an emphasis on ASP.Net Web-API for C.R.U.D operations.
+<p>A project with an emphasis on ASP.Net Web-API for C.R.U.D operations.</p>
 
-Technology stacks and approach used:
-<ul>
+<p>
+  Technology stacks and approach used:
   <ul>
     <li>HTML5</li>
     <li>CSS3</li>
@@ -16,4 +15,13 @@ Technology stacks and approach used:
     <li>LINQ</li>
     <li>MSSQL Database</li>
   </ul>
-</ul>
+</p>
+
+<p>
+  How to run application:
+  <ol>
+    <li>Microsoft Visual Studio 2022 IDE.</li>
+    <li>Double click "Portfolio3_2.sln" to open project.</li>
+    <li>Select "Start" button.</li>
+  </ol>
+</p>
